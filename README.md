@@ -2,7 +2,7 @@
 
 The static website is served from the repository root with GitHub Pages:
 
-https://prodigysmp.github.io/GreedSMP/
+https://koisafishy.github.io/GreedSMP/
 
 ## Updating the site
 
